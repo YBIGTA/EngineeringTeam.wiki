@@ -4,7 +4,7 @@
 - Java 8
 - Protobuf 2.6.1
 - Hadoop 2.9.0
-- Spark 2.3.1
+- Spark 2.3.2
 - Hive 2.3.3
 - Zookeeker 3.4.10
 - Kafka 1.0.0
